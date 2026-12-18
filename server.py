@@ -2,6 +2,9 @@ import xml.etree.ElementTree as ET
 
 import httpx
 from mcp.server import MCPServer
+import truststore
+
+truststore.inject_into_ssl()
 
 mcp = MCPServer("Döviz Kurları", version="0.1.0")
 

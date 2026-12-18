@@ -1,5 +1,8 @@
 import httpx
 import xml.etree.ElementTree as ET
+import truststore
+
+truststore.inject_into_ssl()
 
 URL = "https://www.tcmb.gov.tr/kurlar/today.xml"
 
